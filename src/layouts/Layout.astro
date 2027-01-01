@@ -1,0 +1,127 @@
+---
+interface Props {
+  title: string;
+  description?: string;
+  canonicalURL?: string;
+  ogImage?: string;
+  schema?: Record<string, unknown>;
+}
+
+const {
+  title,
+  description = 'A HASSAN Engenharia e Projeto desenvolve projetos de arquitetura e engenharia, assessoria técnica, legalização de empreendimentos e regularização de obras. Atendimento remoto em todo o Brasil.',
+  canonicalURL,
+  ogImage = '/og-default.png',
+  schema,
+} = Astro.props;
+
+const site = 'https://hassan-engenharia.com';
+const url = canonicalURL ? `${site}${canonicalURL}` : Astro.url;
+const pageTitle = `${title} — HASSAN`;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': `${site}#website`,
+      url: site,
+      name: 'HASSAN',
+      description: 'A HASSAN Engenharia e Projeto desenvolve projetos de arquitetura e engenharia, assessoria técnica, legalização de empreendimentos e regularização de obras. Atendimento remoto em todo o Brasil.',
+      publisher: { '@id': `${site}#organization` },
+    },
+    {
+      '@type': 'Organization',
+      '@id': `${site}#organization`,
+      name: 'HASSAN Engenharia e Projeto',
+      url: site,
+      telephone: '+5516993664590',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Rua João de Guzzi, nº 3785, Loteamento São Carlos II',
+        addressLocality: 'São Carlos',
+        addressRegion: 'SP',
+        postalCode: '13563-006',
+        addressCountry: 'BR',
+      },
+      areaServed: { '@type': 'Country', name: 'Brasil' },
+    },
+    ...(schema ? [schema] : []),
+  ],
+};
+---
+
+<!DOCTYPE html>
+<html lang="pt-BR" class="ag">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>{pageTitle}</title>
+  <meta name="description" content={description} />
+  <meta name="author" content="HASSAN Engenharia e Projeto" />
+  <meta name="generator" content={Astro.generator} />
+  <link rel="canonical" href={url} />
+  <link rel="alternate" type="application/rss+xml" title="HASSAN" href="/rss.xml" />
+  <link rel="sitemap" href="/sitemap-index.xml" />
+  <link rel="icon" href="/favicon.ico" sizes="32x32" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="preload" href="/fonts/Archivo-Variable.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/MartianMono-Variable.woff2" as="font" type="font/woff2" crossorigin />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content={url} />
+  <meta property="og:title" content={pageTitle} />
+  <meta property="og:description" content={description} />
+  <meta property="og:site_name" content="hassan-engenharia.com" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:image" content={ogImage} />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content={pageTitle} />
+  <meta name="twitter:description" content={description} />
+  <meta name="twitter:image" content={ogImage} />
+
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+  <meta http-equiv="content-security-policy" content="default-src 'self';base-uri 'self';object-src 'none';form-action 'none'; script-src 'self' 'sha256-BRCD6CxBzqdkr5DfpKs/7CNY1KqyNmgL9Y2p++gk/V0=' 'sha256-/BpHZJ5Tbf3gdgym9HCbm0EcWWiuQ2fA+5kvhYX79yU=' 'sha256-vU8WP0BumtmQEmZp3+PsHp2IETgW3NFgC624SCbqvOc=' 'sha256-BlttY8dBT9VhtekdMdtg7m1yFvU+6MgaFhRXva+o6OI=' 'sha256-xIb/Pa7FUshAu4ihwjchYcQpyCI8eS8kt40GpOAYCz8=' 'sha256-1BvDVWLr3QCC20uHhUDi27eDFVJpk1uMQJGIWKUks2I=' 'sha256-kmZE/W8I1iuTnl1b3yqzv9/DQZenPngd3NjSKMQl7y0=' 'sha256-Y8t0ntteBwH+PqGKUyjWW3CAk+BNJKSoQc0xZ68FjhM=' 'sha256-0O7iB6zr9x0r6X6eWYITC9V5q+yWCGAoFvcysBGbY9Q=' 'sha256-aaeKtxFniJsiYHXo+3LjIk3rlma0fO+C090My+A0N5c=' 'sha256-xKBggZ2csD5Lp4tQr9izOLUTCZc1Nf4gged/rUHQ2+Y=' 'sha256-2mkrkPfKG5HdF6qWOVbV6XM8cT+fSqsoBXayDHqg3hg='; style-src 'self' ; style-src-elem 'self' 'sha256-aRa4I6fDaNSp1E0d82oHSL2CFasR8PwRHjxfjC6PC5k=' 'sha256-lGOCJ1JoiG0HGR9gKEr/VuY4whj8kNGzCLb6LSyesbo=' 'sha256-vv9IoKo7BSLbWcUHr3tNmfNVmm5L/9Cfn2H6LMk7/ow='; style-src-attr 'unsafe-inline';" />
+</head>
+<body>
+  <a href="#main" class="ag-skip-link">pular para o conteúdo</a>
+  <div class="ag-page">
+    <div class="ag-page__grid">
+      <header class="ag-meta">
+        <a class="ag-meta__id ag-meta__brand" href="/hassan-wordmark.png" download="hassan-engenharia-e-projeto-logo.png" aria-label="Baixar logotipo da HASSAN Engenharia e Projeto" title="Baixar logotipo">
+          <img src="/_astro/hassan-wordmark.BNNXoPNd_ZxOIGQ.webp" alt="HASSAN Engenharia e Projeto" loading="eager" decoding="async" width="110" height="48" />
+        </a>
+        <nav class="ag-meta__nav" aria-label="Navegação principal">
+          <a href="/empresa">empresa</a>
+          <a href="/servicos" aria-current="page">serviços</a>
+          <a href="/portfolio">portfólio</a>
+          <a href="/artigos">artigos</a>
+        </nav>
+        <div class="ag-meta__theme" role="group" aria-label="Tema de cores">
+          <button type="button" data-theme-btn="light" aria-pressed="false">claro</button>
+          <button type="button" data-theme-btn="dark" aria-pressed="false">escuro</button>
+        </div>
+      </header>
+      <main id="main" class="ag-page__main">
+        <slot />
+      </main>
+      <footer class="ag-footer">
+        <span class="ag-footer__left">2027</span>
+        <div class="ag-footer__contact">
+          <a class="ag-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hassanengenhariaeprojeto@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Enviar e-mail para hassanengenhariaeprojeto@gmail.com pelo Gmail">hassanengenhariaeprojeto@gmail.com</a>
+          <a class="ag-link" href="https://wa.me/5516993664590" target="_blank" rel="noopener noreferrer" aria-label="Fale com a HASSAN pelo WhatsApp: (16) 99366-4590">WhatsApp (16) 99366-4590</a>
+        </div>
+        <span class="ag-footer__name">HASSAN Engenharia e Projeto</span>
+      </footer>
+    </div>
+  </div>
+
+  <script type="module">
+    var e=document.documentElement,t=document.querySelectorAll(`[data-theme-btn]`),n=matchMedia(`(prefers-color-scheme: dark)`),r=matchMedia(`(prefers-reduced-motion: reduce)`),i=()=>e.dataset.theme??(n.matches?`dark`:`light`);function a(){for(let e of t)e.setAttribute(`aria-pressed`,String(e.dataset.themeBtn===i()))}function o(t){e.dataset.theme=t;try{localStorage.setItem(`theme`,t)}catch{}a()}for(let n of t)n.addEventListener(`click`,()=>{let t=n.dataset.themeBtn;if(t!==i()){if(!document.startViewTransition||r.matches)return o(t);e.classList.add(`theme-transitioning`),document.startViewTransition(()=>o(t)).finished.finally(()=>e.classList.remove(`theme-transitioning`))}});a(),n.addEventListener(`change`,a);
+  </script>
+</body>
+</html>

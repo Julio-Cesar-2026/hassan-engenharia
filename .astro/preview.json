@@ -1,0 +1,14 @@
+{
+	"pid": 20840,
+	"port": 4322,
+	"url": "http://localhost:4322",
+	"urls": {
+		"local": [
+			"http://localhost:4322/"
+		],
+		"network": [],
+		"networkInterfaceNames": []
+	},
+	"background": false,
+	"startedAt": "2027-01-01T13:38:01.080Z"
+}

@@ -1,0 +1,265 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import '../../styles/global.css';
+import '../../styles/projetos-de-engenharia.css';
+---
+
+<Layout
+  title="Projetos de Engenharia"
+  description="Projetos estruturais, de fundações, hidráulicos e elétricos bem dimensionados para construir com segurança e evitar retrabalho."
+  canonicalURL="/servicos/projetos-de-engenharia"
+>
+<main id="inicio">
+  <!-- Chamada principal -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Estruturais · Fundações · Hidráulicos · Elétricos</p>
+        <h1>Construa com segurança, <em>sem retrabalho.</em></h1>
+        <p class="hero-lead">A Hassan Engenharia e Projeto elabora projetos estruturais, de fundações, hidráulicos e elétricos bem dimensionados desde o desenho — para a obra avançar com previsibilidade, da fundação a cada ponto de água e de energia no lugar certo.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="mailto:hassanengenhariaeprojeto@gmail.com?subject=Pedido%20de%20proposta%20%E2%80%94%20Hassan%20Engenharia%20e%20Projeto">
+            Pedir uma proposta
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 12h15m-6-7 7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </a>
+          <a class="btn btn-ghost" href="#servicos">Ver serviços</a>
+        </div>
+      </div>
+      <figure class="blueprint" style="margin: 0">
+        <svg viewBox="0 0 520 380" role="img" aria-label="Desenho esquemático de planta com pilares da estrutura, traçados hidráulicos em azul e circuitos elétricos em dourado">
+          <!-- Planta -->
+          <g fill="none" stroke="#8fa8c8" stroke-width="2">
+            <rect x="40" y="36" width="440" height="292"></rect>
+            <path d="M40 196h170v132M210 196V36M348 196v-74h132M348 122V36"></path>
+            <path d="M120 328v-56h90" stroke-width="1.4"></path>
+          </g>
+          <!-- Pilares da estrutura -->
+          <g fill="#0a1a33" stroke="#d7e0ef" stroke-width="2.2">
+            <rect x="33" y="29" width="14" height="14"></rect>
+            <rect x="203" y="29" width="14" height="14"></rect>
+            <rect x="341" y="29" width="14" height="14"></rect>
+            <rect x="473" y="29" width="14" height="14"></rect>
+            <rect x="203" y="189" width="14" height="14"></rect>
+            <rect x="341" y="189" width="14" height="14"></rect>
+            <rect x="33" y="321" width="14" height="14"></rect>
+            <rect x="473" y="321" width="14" height="14"></rect>
+          </g>
+          <!-- Portas -->
+          <g fill="none" stroke="#5b76a0" stroke-width="1.4">
+            <path d="M210 150a46 46 0 0 1 46 46"></path>
+            <path d="M348 268a44 44 0 0 0-44-44"></path>
+          </g>
+          <!-- Hidráulica -->
+          <g fill="none" stroke="#6fb3e0" stroke-width="3" stroke-linecap="round">
+            <path d="M70 66h110v70h-46"></path>
+            <path d="M70 66v150h64"></path>
+            <path d="M134 216h46"></path>
+            <path d="M386 66h64v56"></path>
+          </g>
+          <g fill="#0a1a33" stroke="#6fb3e0" stroke-width="2.4">
+            <circle cx="134" cy="136" r="8"></circle>
+            <circle cx="134" cy="216" r="8"></circle>
+            <circle cx="180" cy="216" r="8"></circle>
+            <circle cx="450" cy="122" r="8"></circle>
+          </g>
+          <!-- Reservatório -->
+          <g>
+            <rect x="52" y="44" width="36" height="44" fill="none" stroke="#6fb3e0" stroke-width="2.4"></rect>
+            <path d="M52 62h36M52 74h36" stroke="#6fb3e0" stroke-width="1.4"></path>
+          </g>
+          <!-- Elétrica -->
+          <g fill="none" stroke="#e3c07f" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="7 6">
+            <path d="M268 300V238h96V160"></path>
+            <path d="M268 300h-170"></path>
+            <path d="M364 238h84"></path>
+          </g>
+          <g fill="#e3c07f">
+            <circle cx="364" cy="160" r="5"></circle>
+            <circle cx="448" cy="238" r="5"></circle>
+            <circle cx="98" cy="300" r="5"></circle>
+            <circle cx="279" cy="92" r="5"></circle>
+          </g>
+          <!-- Quadro de distribuição -->
+          <g>
+            <rect x="250" y="284" width="36" height="32" fill="none" stroke="#e3c07f" stroke-width="2.4"></rect>
+            <path d="M258 292v16M268 292v16M278 292v16" stroke="#e3c07f" stroke-width="1.8"></path>
+          </g>
+          <!-- Luminária -->
+          <g stroke="#e3c07f" stroke-width="1.8">
+            <circle cx="279" cy="92" r="15" fill="none"></circle>
+            <path d="M269 82l20 20M289 82l-20 20"></path>
+          </g>
+          <!-- Rótulos -->
+          <g font-family="Archivo, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">
+            <text x="52" y="112" fill="#6fb3e0">AF</text>
+            <text x="192" y="212" fill="#6fb3e0">ES</text>
+            <text x="296" y="306" fill="#e3c07f">QD</text>
+            <text x="404" y="112" fill="#6fb3e0">AP</text>
+            <text x="222" y="52" fill="#d7e0ef">P1</text>
+          </g>
+          <!-- Cota -->
+          <g stroke="#5b76a0" stroke-width="1.2">
+            <path d="M40 356h440"></path>
+            <path d="M40 348v16M480 348v16"></path>
+          </g>
+          <g fill="#5b76a0">
+            <path d="M40 356l12-4v8zM480 356l-12-4v8z"></path>
+          </g>
+        </svg>
+        <figcaption>
+          <span class="legend-item"><span class="legend-swatch frame"></span> Pilares da estrutura</span>
+          <span class="legend-item"><span class="legend-swatch pipe"></span> Traçado hidráulico</span>
+          <span class="legend-item"><span class="legend-swatch wire"></span> Circuitos elétricos</span>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="hero-strip">
+      <div class="wrap">
+        <ul>
+          <li>Pilares, vigas e lajes</li>
+          <li>Fundações</li>
+          <li>Água fria e quente</li>
+          <li>Esgoto</li>
+          <li>Águas pluviais</li>
+          <li>Reservatórios</li>
+          <li>Distribuição elétrica</li>
+          <li>Iluminação e tomadas</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Serviços -->
+  <section class="section" id="servicos">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Serviços</p>
+        <h2>Quatro projetos, uma obra bem resolvida</h2>
+        <p>Estrutura, fundações, hidráulica e elétrica pensadas em conjunto, com dimensionamento definido em projeto antes de a obra começar.</p>
+      </div>
+      <div class="services-grid">
+        <article class="service reveal">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none">
+              <path d="M4 21h16" stroke="#c6a15b" stroke-width="1.7" stroke-linecap="round"></path>
+              <path d="M6.5 21V9.5M12 21V9.5M17.5 21V9.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
+              <path d="M3.5 9.5h17M5.5 5h13" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <h3>Projetos estruturais</h3>
+          <p>A estrutura que sustenta a edificação, dimensionada para as cargas previstas e detalhada para a execução na obra.</p>
+          <ul>
+            <li><strong>Pilares e vigas</strong> <span>— posicionamento e dimensionamento dos elementos.</span></li>
+            <li><strong>Lajes</strong> <span>— definição e dimensionamento dos pisos e da cobertura.</span></li>
+            <li><strong>Cargas</strong> <span>— levantamento e caminho das cargas até as fundações.</span></li>
+            <li><strong>Detalhamento</strong> <span>— desenhos e especificações para executar a estrutura.</span></li>
+          </ul>
+        </article>
+        <article class="service reveal">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none">
+              <path d="M12 3v7.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
+              <path d="M8.5 3h7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
+              <path d="M7.5 10.5h9l2.5 5h-14l2.5-5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"></path>
+              <path d="M3 19.5h18" stroke="#c6a15b" stroke-width="1.7" stroke-linecap="round"></path>
+              <path d="m6.5 19.5-1.8 2.2M12 19.5l-1.8 2.2M17.5 19.5l-1.8 2.2" stroke="#c6a15b" stroke-width="1.5" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <h3>Projetos de fundações</h3>
+          <p>A base da construção definida a partir das cargas da estrutura e das condições do solo, para apoiar a obra com segurança.</p>
+          <ul>
+            <li><strong>Escolha da solução</strong> <span>— tipo de fundação definido para cada obra.</span></li>
+            <li><strong>Dimensionamento</strong> <span>— elementos dimensionados para as cargas da estrutura.</span></li>
+            <li><strong>Locação</strong> <span>— posição e cotas de cada elemento em planta.</span></li>
+            <li><strong>Detalhamento</strong> <span>— desenhos e especificações para a execução.</span></li>
+          </ul>
+        </article>
+        <article class="service reveal">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none">
+              <path d="M12 3.5c3.2 3.9 5.5 7.1 5.5 10.2a5.5 5.5 0 1 1-11 0C6.5 10.6 8.8 7.4 12 3.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"></path>
+              <path d="M9.4 14.2a2.8 2.8 0 0 0 2 3.4" stroke="#c6a15b" stroke-width="1.7" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <h3>Projetos hidráulicos</h3>
+          <p>O caminho da água definido no desenho: abastecimento, escoamento e reserva dimensionados para o uso real da edificação.</p>
+          <ul>
+            <li><strong>Água fria e quente</strong> <span>— pontos de consumo e traçados de distribuição.</span></li>
+            <li><strong>Esgoto</strong> <span>— coleta e condução dos efluentes.</span></li>
+            <li><strong>Águas pluviais</strong> <span>— captação e escoamento da água da chuva.</span></li>
+            <li><strong>Reservatórios</strong> <span>— capacidade de reserva dimensionada.</span></li>
+          </ul>
+        </article>
+        <article class="service reveal">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none">
+              <path d="M13 2.5 5 13.5h5L9.5 21.5 19 10h-5.5L13 2.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"></path>
+            </svg>
+          </div>
+          <h3>Projetos elétricos</h3>
+          <p>Energia distribuída com critério: cargas, circuitos e pontos previstos em projeto, sem improvisos na execução.</p>
+          <ul>
+            <li><strong>Distribuição</strong> <span>— alimentação e divisão das cargas.</span></li>
+            <li><strong>Quadros</strong> <span>— quadros de distribuição dimensionados.</span></li>
+            <li><strong>Circuitos</strong> <span>— circuitos definidos por uso e demanda.</span></li>
+            <li><strong>Iluminação e tomadas</strong> <span>— pontos posicionados em planta.</span></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Como funciona -->
+  <section class="section how" id="como-funciona">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Como funciona</p>
+        <h2>Do primeiro contato à entrega</h2>
+        <p>Um caminho simples, em três passos, até o projeto pronto para a obra.</p>
+      </div>
+      <ol class="steps">
+        <li class="step reveal">
+          <div class="step-num" aria-hidden="true">1</div>
+          <h3>Conversa e levantamento</h3>
+          <p>Você conta o que pretende construir e reunimos as informações do imóvel e das suas necessidades.</p>
+        </li>
+        <li class="step reveal">
+          <div class="step-num" aria-hidden="true">2</div>
+          <h3>Projeto e dimensionamento</h3>
+          <p>Dimensionamos a estrutura e as fundações e desenhamos os traçados hidráulicos e elétricos para a demanda prevista.</p>
+        </li>
+        <li class="step reveal">
+          <div class="step-num" aria-hidden="true">3</div>
+          <h3>Entrega da documentação</h3>
+          <p>Você recebe a documentação do projeto, pronta para orientar a execução na obra.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section class="section cta" id="contato">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Contato</p>
+        <h2>Conte o que você vai construir</h2>
+        <p>Envie um e-mail descrevendo a sua obra e o que você precisa — projeto estrutural, de fundações, hidráulico, elétrico ou uma combinação deles — e peça uma proposta.</p>
+      </div>
+      <div class="reveal">
+        <a class="btn btn-gold" href="mailto:hassanengenhariaeprojeto@gmail.com?subject=Pedido%20de%20proposta%20%E2%80%94%20Hassan%20Engenharia%20e%20Projeto&body=Ol%C3%A1%2C%20gostaria%20de%20pedir%20uma%20proposta.%0A%0ATipo%20de%20projeto%20(estrutural%2C%20funda%C3%A7%C3%B5es%2C%20hidr%C3%A1ulico%2C%20el%C3%A9trico%20ou%20combina%C3%A7%C3%A3o)%3A%0ADescri%C3%A7%C3%A3o%20da%20obra%3A">
+          Pedir uma proposta por e-mail
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="3" y="5.5" width="18" height="13" rx="1.5" stroke="currentColor" stroke-width="2"></rect>
+            <path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </a>
+        <br>
+        <a class="cta-mail" href="mailto:hassanengenhariaeprojeto@gmail.com">hassanengenhariaeprojeto@gmail.com</a>
+        <p class="cta-note">Se já tiver a planta do imóvel, anexe ao e-mail: ela ajuda a preparar a proposta com mais precisão.</p>
+      </div>
+    </div>
+  </section>
+</main>
+</Layout>
